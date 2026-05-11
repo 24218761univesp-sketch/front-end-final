@@ -800,3 +800,17 @@ main.bg-blue .background-blue section.main-content-user input {
     }
 
 }
+@media (max-width: 768px) {
+
+    .donate-heading {
+        font-size: 0.75rem;
+        letter-spacing: 0.08em;
+        line-height: 1.5;
+        text-align: center;
+    }
+
+    .donate-heading span {
+        white-space: nowrap;
+    }
+
+}
